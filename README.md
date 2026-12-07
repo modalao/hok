@@ -4,10 +4,10 @@
 
 ## 1. 获取代码、模型和数据
 
-从 GitHub 克隆项目。把下面的示例地址换成交接人提供的仓库地址。代码、标注 JSON、类别表和视频索引会一起从 GitHub 下载。运行现有模型还需要从网盘下载模型包和视频包。
+运行下面的命令克隆 modalao/hok，并进入本地 OpenTAD 目录。代码、标注 JSON、类别表和视频索引会一起从 GitHub 下载。运行现有模型还需要从网盘下载模型包和视频包。
 
 ~~~bash
-git clone https://github.com/your-account/your-repo.git OpenTAD
+git clone https://github.com/modalao/hok.git OpenTAD
 cd OpenTAD
 ~~~
 
