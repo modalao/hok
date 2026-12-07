@@ -41,6 +41,46 @@ def parse_args():
     return args
 
 
+def load_pretrained_submodules(model, cfg, logger):
+    """Hot-start the joint point head and/or the backbone adapter from existing checkpoints.
+
+    - cfg.model.point_head.pretrained: standalone GRU head state dict (strict, point_head only)
+    - cfg.model.backbone.custom.pretrain_adapter: AdaTAD checkpoint whose adapter weights
+      (state_dict_ema) are copied into the backbone adapter (non-adapter ViT keeps K400 init)
+    """
+    model_cfg = cfg.model
+
+    # 1. point head
+    if model_cfg.get("point_head") is not None and model_cfg.point_head.get("pretrained"):
+        ckpt_path = model_cfg.point_head.pretrained
+        state = torch.load(ckpt_path, map_location="cpu")
+        if isinstance(state, dict) and "state_dict" in state:
+            state = state["state_dict"]
+        model.point_head.load_state_dict(state, strict=True)
+        logger.info(f"Hot-started point_head from {ckpt_path}")
+
+    # 2. backbone adapter
+    backbone_cfg = model_cfg.get("backbone")
+    custom = backbone_cfg.get("custom") if backbone_cfg is not None else None
+    pretrain_adapter = custom.get("pretrain_adapter") if custom is not None else None
+    if pretrain_adapter:
+        ckpt = torch.load(pretrain_adapter, map_location="cpu")
+        ema = ckpt.get("state_dict_ema", ckpt.get("state_dict"))
+        ema = {k[7:] if k.startswith("module.") else k: v for k, v in ema.items()}
+        adapter = {
+            k[len("backbone."):] if k.startswith("backbone.") else k: v
+            for k, v in ema.items()
+            if "adapter" in k
+        }
+        missing, unexpected = model.backbone.load_state_dict(adapter, strict=False)
+        if unexpected:
+            logger.warning(f"backbone adapter hot-start unexpected keys: {unexpected}")
+        logger.info(
+            f"Hot-started backbone adapter from {pretrain_adapter} "
+            f"({len(adapter)} adapter keys, {len(unexpected)} unexpected)"
+        )
+
+
 def main():
     args = parse_args()
 
@@ -102,6 +142,9 @@ def main():
 
     # build model
     model = build_detector(cfg.model)
+
+    # hot-start the point head / backbone adapter (no-op when the config keys are absent)
+    load_pretrained_submodules(model, cfg, logger)
 
     # DDP
     use_static_graph = getattr(cfg.solver, "static_graph", False)
@@ -165,6 +208,7 @@ def main():
     # train the detector
     logger.info("Training Starts...\n")
     val_loss_best = 1e6
+    mAP_best = 0.0
     val_start_epoch = cfg.workflow.get("val_start_epoch", 0)
     for epoch in range(resume_epoch + 1, max_epoch):
         train_loader.sampler.set_epoch(epoch)
@@ -211,7 +255,7 @@ def main():
         # eval for one epoch
         if epoch >= val_start_epoch:
             if (cfg.workflow.val_eval_interval > 0) and ((epoch + 1) % cfg.workflow.val_eval_interval == 0):
-                eval_one_epoch(
+                metrics_dict = eval_one_epoch(
                     test_loader,
                     model,
                     cfg,
@@ -222,6 +266,14 @@ def main():
                     world_size=args.world_size,
                     not_eval=args.not_eval,
                 )
+
+                # save the best checkpoint by Average-mAP
+                if args.rank == 0 and metrics_dict is not None and "average_mAP" in metrics_dict:
+                    if metrics_dict["average_mAP"] > mAP_best:
+                        logger.info(f"New best mAP {metrics_dict['average_mAP'] * 100:.2f}% at epoch {epoch}")
+                        mAP_best = metrics_dict["average_mAP"]
+                        save_best_checkpoint(model, model_ema, epoch, work_dir=cfg.work_dir)
+
     logger.info("Training Over...\n")
 
 

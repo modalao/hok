@@ -1,3 +1,4 @@
+import glob
 import os
 import torch
 
@@ -33,5 +34,9 @@ def save_best_checkpoint(model, model_ema, epoch, work_dir=None):
     if not os.path.exists(save_dir):
         os.mkdir(save_dir)
 
-    checkpoint_path = os.path.join(save_dir, f"best.pth")
+    # keep only a single {epoch}_best.pth: drop any previous best checkpoint
+    for old_best in glob.glob(os.path.join(save_dir, "*_best.pth")):
+        os.remove(old_best)
+
+    checkpoint_path = os.path.join(save_dir, f"{epoch}_best.pth")
     torch.save(save_states, checkpoint_path)

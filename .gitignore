@@ -7,10 +7,18 @@ dataset
 /exps/
 /trash/
 
-# ignore annotation
+# Version HOK annotations, class lists, and indexes.
 !/data/
 /data/*
 !/data/*.sh
+!/data/hok/
+/data/hok/**
+!/data/hok/*.json
+!/data/hok/README_merged247.md
+!/data/hok/hok_*/
+!/data/hok/hok_*/annotations/
+!/data/hok/hok_*/annotations/*.json
+!/data/hok/hok_*/annotations/category_idx.txt
 
 dcgm
 log
@@ -121,3 +129,17 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+# HOK local data and distribution archives
+/kpl_new_video/*
+!/kpl_new_video/*.json
+/kpl_original_video/
+/kpl_original_video.zip
+/fonts/
+/*.zip
+/*.tar
+/*.tar.gz
+/*.tgz
+*.pth
+*.pt
+*.mp4
+*.safetensors

@@ -1,0 +1,97 @@
+{
+  "source_sha256": {
+    "kpl_new_video/hok_18_247.json": "53bc7f051cb093a2ce055cb583cb37040b6f37004a2fbe886b506384447e989a",
+    "kpl_new_video/hok_18_247_video_mapping.json": "4235d5ef1ba883ea15bad1de703ae10b0bc28ce8a80fae51ac9e832bb81a0c04",
+    "kpl_new_video/hok_18_247_summary.json": "6f6ce3f7aa08264c060f88aad73ee81120c99e27d88b3b4f9ff4a29c9c41b627",
+    "data/hok/video_manifest.json": "0092628cac54233790a5000c6ba1c66f5b2a1a8b3772c75dfd34ae1290093551",
+    "data/hok/hok_18/annotations/hok_18.json": "ad16bc7f86167502571490c8230748fe820e3db6813cb81d8e9a7c26512cce32",
+    "data/hok/hok_18/annotations/category_idx.txt": "1291671e337ee5f4fa47672919796cb84ecfe6e9d7a25ba91ca3fa05db7bb3ca",
+    "data/hok/hok_24/annotations/hok_24.json": "1d7ed15dad296bd65f4b2f41e864d11eb22d01eacd9cbdde00c8d817e61cd9ff",
+    "data/hok/hok_24/annotations/category_idx.txt": "44b509178b797f89732556273a2787299225d7ec9d5eea1f7f33328f235f4f5d"
+  },
+  "new_videos": 247,
+  "new_annotations": 2037,
+  "video_directory": "data/hok/videos",
+  "label_id_policy": "zero-based index in each unchanged category_idx.txt",
+  "subset_policy": "preserve training/validation from both input annotations",
+  "new_video_lane_annotations": "not provided; no synthetic lane annotations added",
+  "segment_repairs_in_merged_only": [
+    {
+      "classes": 24,
+      "video_id": "kpl_018_part1",
+      "label": "中路线劣",
+      "original_segment": [
+        300,
+        301
+      ],
+      "merged_segment": [
+        300,
+        300.167
+      ]
+    }
+  ],
+  "datasets": {
+    "18": {
+      "videos": 368,
+      "subsets": {
+        "training": 257,
+        "validation": 111
+      },
+      "annotations": 2856,
+      "annotations_by_label": {
+        "击杀中立红隼": 23,
+        "击杀中立赤甲": 255,
+        "击杀我方双猪": 345,
+        "击杀中立空间之灵": 229,
+        "击杀中立暴君": 126,
+        "团战": 366,
+        "击杀我方双狼": 237,
+        "击杀我方红buff": 232,
+        "击杀我方猴子": 187,
+        "击杀我方蜥蜴": 203,
+        "击杀我方蓝buff": 323,
+        "击杀敌方双猪": 53,
+        "击杀中立主宰": 24,
+        "击杀敌方烈雉": 55,
+        "击杀敌方蓝buff": 33,
+        "击杀敌方蜥蜴": 6,
+        "击杀我方烈雉": 136,
+        "击杀敌方红buff": 23
+      }
+    },
+    "24": {
+      "videos": 369,
+      "subsets": {
+        "training": 258,
+        "validation": 111
+      },
+      "annotations": 3796,
+      "annotations_by_label": {
+        "中路线劣": 354,
+        "击杀中立红隼": 23,
+        "上路线优": 75,
+        "击杀中立赤甲": 255,
+        "中路线优": 343,
+        "击杀我方双猪": 345,
+        "击杀中立空间之灵": 229,
+        "下路线劣": 41,
+        "上路线劣": 57,
+        "击杀中立暴君": 126,
+        "团战": 366,
+        "击杀我方双狼": 237,
+        "击杀我方红buff": 232,
+        "击杀我方猴子": 187,
+        "击杀我方蜥蜴": 203,
+        "击杀我方蓝buff": 323,
+        "击杀敌方双猪": 53,
+        "击杀中立主宰": 24,
+        "击杀敌方烈雉": 55,
+        "下路线优": 70,
+        "击杀敌方蓝buff": 33,
+        "击杀敌方蜥蜴": 6,
+        "击杀我方烈雉": 136,
+        "击杀敌方红buff": 23
+      }
+    }
+  }
+}

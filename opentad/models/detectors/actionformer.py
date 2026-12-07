@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 
-from ..builder import DETECTORS
+from ..builder import DETECTORS, build_head
 from .single_stage import SingleStageDetector
 from ..bricks import Scale, AffineDropPath
 
@@ -14,6 +14,7 @@ class ActionFormer(SingleStageDetector):
         rpn_head,
         neck=None,
         backbone=None,
+        point_head=None,
     ):
         super().__init__(
             backbone=backbone,
@@ -21,6 +22,9 @@ class ActionFormer(SingleStageDetector):
             projection=projection,
             rpn_head=rpn_head,
         )
+
+        # optional parallel GRU point head (outputs the 6 point classes on backbone features)
+        self.point_head = build_head(point_head) if point_head is not None else None
 
         n_mha_win_size = self.projection.n_mha_win_size
         if isinstance(n_mha_win_size, int):
@@ -68,17 +72,45 @@ class ActionFormer(SingleStageDetector):
         # pad the features and unsqueeze the mask for actionformer
         x, masks = self.pad_data(x, masks)
 
+        # parallel point head on the backbone features (always run so DDP static_graph
+        # sees no unused params); it filters gt_label < 6 and builds its own soft targets
+        if self.point_head is not None:
+            point_losses = self.point_head.forward_train(
+                x,
+                masks,
+                gt_segments=gt_segments,
+                gt_labels=gt_labels,
+                metas=metas,
+                **kwargs,
+            )
+            losses.update(point_losses)
+
         if self.with_projection:
             x, masks = self.projection(x, masks)
 
         if self.with_neck:
             x, masks = self.neck(x, masks)
 
+        # route segment labels: gt_label >= 6 are the 18 segment classes -> subtract 6 so
+        # they align with the hok_18 class order (the rpn_head only does segments now)
+        seg_segments, seg_labels = gt_segments, gt_labels
+        if self.point_head is not None:
+            num_point_classes = self.point_head.num_classes
+            seg_segments, seg_labels = [], []
+            for segs, labs in zip(gt_segments, gt_labels):
+                if segs is None or segs.numel() == 0:
+                    seg_segments.append(segs)
+                    seg_labels.append(labs)
+                else:
+                    keep = labs >= num_point_classes
+                    seg_segments.append(segs[keep])
+                    seg_labels.append(labs[keep] - num_point_classes)
+
         loc_losses = self.rpn_head.forward_train(
             x,
             masks,
-            gt_segments=gt_segments,
-            gt_labels=gt_labels,
+            gt_segments=seg_segments,
+            gt_labels=seg_labels,
             **kwargs,
         )
         losses.update(loc_losses)
@@ -95,6 +127,9 @@ class ActionFormer(SingleStageDetector):
 
         x, masks = self.pad_data(x, masks)
 
+        point_masks = masks
+        point_logits = self.point_head.forward_test(x, point_masks) if self.point_head is not None else None
+
         if self.with_projection:
             x, masks = self.projection(x, masks)
 
@@ -102,8 +137,51 @@ class ActionFormer(SingleStageDetector):
             x, masks = self.neck(x, masks)
 
         rpn_proposals, rpn_scores = self.rpn_head.forward_test(x, masks, **kwargs)
+        if point_logits is not None:
+            rpn_proposals, rpn_scores = self.merge_point_predictions(
+                rpn_proposals, rpn_scores, point_logits, point_masks, metas
+            )
         predictions = rpn_proposals, rpn_scores
         return predictions
+
+    def merge_point_predictions(self, proposals, scores, point_logits, masks, metas):
+        """Return all joint classes in the annotation's order and snippet coordinates.
+
+        Point targets use the left endpoint of a one-second interval. Decode local
+        maxima before the existing shared top-k, seconds conversion and sliding-window
+        segment NMS, so the joint model follows the same detection evaluation path.
+        """
+        if metas is None:
+            raise ValueError("Joint point inference requires fps and snippet_stride in metas")
+        num_point_classes = self.point_head.num_classes
+        indices = self.point_head.point_label_indices
+        if indices is None:
+            indices = list(range(num_point_classes))
+        if sorted(indices) != list(range(num_point_classes)):
+            raise ValueError("point_label_indices must map every global point class exactly once")
+        local_to_global = torch.argsort(torch.tensor(indices, device=point_logits.device))
+        curves = point_logits.sigmoid().masked_fill(~masks[:, None].bool(), -float("inf"))
+        left = torch.nn.functional.pad(curves[..., :-1], (1, 0), value=-float("inf"))
+        right = torch.nn.functional.pad(curves[..., 1:], (0, 1), value=-float("inf"))
+        peaks = (curves > left) & (curves >= right) & masks[:, None].bool()
+        joint_proposals, joint_scores = [], []
+        for i, (segments, segment_scores, meta) in enumerate(zip(proposals, scores, metas)):
+            fps, stride = float(meta["fps"]), float(meta["snippet_stride"])
+            if fps <= 0 or stride <= 0:
+                raise ValueError("Joint point inference requires positive fps and snippet_stride")
+            local_labels, positions = peaks[i].nonzero(as_tuple=True)
+            starts = positions.to(segments.dtype)
+            width = self.point_head.event_duration * fps / stride
+            point_segments = torch.stack((starts, starts + width), dim=-1)
+            num_classes = num_point_classes + segment_scores.shape[-1]
+            point_scores = segment_scores.new_zeros((len(positions), num_classes))
+            point_scores[torch.arange(len(positions), device=positions.device), local_to_global[local_labels]] = (
+                curves[i, local_labels, positions].to(point_scores.dtype)
+            )
+            segment_scores = torch.nn.functional.pad(segment_scores, (num_point_classes, 0))
+            joint_proposals.append(torch.cat((segments, point_segments), dim=0))
+            joint_scores.append(torch.cat((segment_scores, point_scores), dim=0))
+        return joint_proposals, joint_scores
 
     def get_optim_groups(self, cfg):
         # separate out all parameters that with / without weight decay
@@ -136,6 +214,12 @@ class ActionFormer(SingleStageDetector):
                     no_decay.add(fpn)
                 elif pn.endswith("rel_pe"):
                     # corner case for relative position encoding
+                    no_decay.add(fpn)
+                elif isinstance(m, nn.GRU) and pn.startswith("weight"):
+                    # GRU params are named weight_ih_l0 / weight_hh_l0[_reverse]
+                    decay.add(fpn)
+                elif isinstance(m, nn.GRU) and pn.startswith("bias"):
+                    # GRU params are named bias_ih_l0 / bias_hh_l0[_reverse]
                     no_decay.add(fpn)
 
         # validate that we considered every parameter

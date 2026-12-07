@@ -1,0 +1,34 @@
+{
+  "videos": 247,
+  "source_records": 254,
+  "annotations": 2037,
+  "subsets": {
+    "training": 173,
+    "validation": 74
+  },
+  "seed": 20261017,
+  "source": "E:\\ai教练\\训练数据\\KPL视频下载\\视频时间标注\\kpl_thumos14_segments.json",
+  "time_reference": "local_video_seconds",
+  "verified": true,
+  "original_unchanged": true,
+  "label_mapping": {
+    "团战": 0,
+    "击杀中立主宰": 1,
+    "击杀中立暴君": 2,
+    "击杀中立空间之灵": 3,
+    "击杀中立红隼": 4,
+    "击杀中立赤甲": 5,
+    "击杀我方双狼": 6,
+    "击杀我方双猪": 7,
+    "击杀我方烈雉": 8,
+    "击杀我方猴子": 9,
+    "击杀我方红buff": 10,
+    "击杀我方蓝buff": 11,
+    "击杀我方蜥蜴": 12,
+    "击杀敌方双猪": 13,
+    "击杀敌方烈雉": 14,
+    "击杀敌方红buff": 15,
+    "击杀敌方蓝buff": 16,
+    "击杀敌方蜥蜴": 17
+  }
+}

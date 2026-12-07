@@ -1,0 +1,2479 @@
+[
+  {
+    "video_id": "2026-01-14_北京WB_VS_成都AG超玩会_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_北京WB_VS_成都AG超玩会_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_066_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_北京WB_VS_成都AG超玩会_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_北京WB_VS_成都AG超玩会_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_068_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_北京WB_VS_成都AG超玩会_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_北京WB_VS_成都AG超玩会_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_067_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_北京WB_VS_成都AG超玩会_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_北京WB_VS_成都AG超玩会_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_070_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_北京WB_VS_成都AG超玩会_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_北京WB_VS_成都AG超玩会_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D3_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_069_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_深圳DYG_VS_重庆狼队_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_深圳DYG_VS_重庆狼队_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_063_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_深圳DYG_VS_重庆狼队_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_深圳DYG_VS_重庆狼队_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_065_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-14_深圳DYG_VS_重庆狼队_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-14_深圳DYG_VS_重庆狼队_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W1D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_064_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京JDG_VS_KSG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京JDG_VS_KSG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_071_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京JDG_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京JDG_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D1_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_073_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京JDG_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京JDG_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D1_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_072_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京JDG_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京JDG_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D1_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_075_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京JDG_VS_KSG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京JDG_VS_KSG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D1_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_074_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京WB_VS_长沙TES.A_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京WB_VS_长沙TES.A_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_079_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京WB_VS_长沙TES.A_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京WB_VS_长沙TES.A_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_081_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京WB_VS_长沙TES.A_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京WB_VS_长沙TES.A_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_080_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_北京WB_VS_长沙TES.A_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_北京WB_VS_长沙TES.A_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_082_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_杭州LGD.NBW_VS_济南RW侠_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_杭州LGD.NBW_VS_济南RW侠_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_077_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_杭州LGD.NBW_VS_济南RW侠_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_杭州LGD.NBW_VS_济南RW侠_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_076_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-18_杭州LGD.NBW_VS_济南RW侠_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-18_杭州LGD.NBW_VS_济南RW侠_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M1W5D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_078_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_佛山DRG_VS_广州TTG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_佛山DRG_VS_广州TTG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_092_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_佛山DRG_VS_广州TTG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_佛山DRG_VS_广州TTG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D1_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_094_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_佛山DRG_VS_广州TTG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_佛山DRG_VS_广州TTG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D1_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_093_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_佛山DRG_VS_广州TTG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_佛山DRG_VS_广州TTG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D1_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_096_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_佛山DRG_VS_广州TTG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_佛山DRG_VS_广州TTG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D1_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_095_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_南通Hero久竞_VS_KSG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_南通Hero久竞_VS_KSG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_087_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_南通Hero久竞_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_南通Hero久竞_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_089_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_南通Hero久竞_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_南通Hero久竞_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_088_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_南通Hero久竞_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_南通Hero久竞_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_091_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_南通Hero久竞_VS_KSG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_南通Hero久竞_VS_KSG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D3_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_090_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_深圳DYG_VS_上海RNG.M_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_深圳DYG_VS_上海RNG.M_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_083_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_深圳DYG_VS_上海RNG.M_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_深圳DYG_VS_上海RNG.M_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_085_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_深圳DYG_VS_上海RNG.M_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_深圳DYG_VS_上海RNG.M_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_084_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-22_深圳DYG_VS_上海RNG.M_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-22_深圳DYG_VS_上海RNG.M_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W2D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_086_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_上海EDG.M_VS_长沙TES.A_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_上海EDG.M_VS_长沙TES.A_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_097_part1",
+      "kpl_105_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_上海EDG.M_VS_长沙TES.A_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_上海EDG.M_VS_长沙TES.A_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_099_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_上海EDG.M_VS_长沙TES.A_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_上海EDG.M_VS_长沙TES.A_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_098_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_上海EDG.M_VS_长沙TES.A_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_上海EDG.M_VS_长沙TES.A_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_101_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_上海EDG.M_VS_长沙TES.A_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_上海EDG.M_VS_长沙TES.A_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D2_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_100_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_杭州LGD.NBW_VS_西安WE_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_杭州LGD.NBW_VS_西安WE_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_102_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_杭州LGD.NBW_VS_西安WE_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_杭州LGD.NBW_VS_西安WE_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D1_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_104_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_杭州LGD.NBW_VS_西安WE_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_杭州LGD.NBW_VS_西安WE_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D1_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_103_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_济南RW侠_VS_重庆狼队_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_济南RW侠_VS_重庆狼队_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_107_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-01-23_济南RW侠_VS_重庆狼队_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-01-23_济南RW侠_VS_重庆狼队_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M2W3D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_106_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-13_成都AG超玩会_VS_北京JDG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-13_成都AG超玩会_VS_北京JDG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M5W4D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_183_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-13_成都AG超玩会_VS_北京JDG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-13_成都AG超玩会_VS_北京JDG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M5W4D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_185_part1",
+      "kpl_186_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-13_成都AG超玩会_VS_北京JDG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-13_成都AG超玩会_VS_北京JDG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M5W4D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_184_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-13_成都AG超玩会_VS_北京JDG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-13_成都AG超玩会_VS_北京JDG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M5W4D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_188_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-13_成都AG超玩会_VS_北京JDG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-13_成都AG超玩会_VS_北京JDG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M5W4D3_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_187_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-25_长沙TES.A_VS_北京JDG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-25_长沙TES.A_VS_北京JDG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M6W2D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_189_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-25_长沙TES.A_VS_北京JDG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-25_长沙TES.A_VS_北京JDG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M6W2D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_190_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-28_南通Hero久竞_VS_北京JDG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-28_南通Hero久竞_VS_北京JDG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M6W5D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_191_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-28_南通Hero久竞_VS_北京JDG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-28_南通Hero久竞_VS_北京JDG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M6W5D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_192_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-02-28_南通Hero久竞_VS_北京JDG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-02-28_南通Hero久竞_VS_北京JDG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M6W5D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_194_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-07_成都AG超玩会_VS_北京WB_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-07_成都AG超玩会_VS_北京WB_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W1D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_173_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-07_成都AG超玩会_VS_北京WB_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-07_成都AG超玩会_VS_北京WB_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W1D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_175_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-07_成都AG超玩会_VS_北京WB_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-07_成都AG超玩会_VS_北京WB_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W1D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_174_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-07_成都AG超玩会_VS_北京WB_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-07_成都AG超玩会_VS_北京WB_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W1D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_177_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-07_成都AG超玩会_VS_北京WB_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-07_成都AG超玩会_VS_北京WB_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W1D3_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_176_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-08_北京JDG_VS_重庆狼队_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-08_北京JDG_VS_重庆狼队_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W2D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_178_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-08_北京JDG_VS_重庆狼队_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-08_北京JDG_VS_重庆狼队_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W2D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_180_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-08_北京JDG_VS_重庆狼队_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-08_北京JDG_VS_重庆狼队_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W2D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_179_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-08_北京JDG_VS_重庆狼队_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-08_北京JDG_VS_重庆狼队_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W2D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_182_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-08_北京JDG_VS_重庆狼队_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-08_北京JDG_VS_重庆狼队_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M7W2D3_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_181_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-11_北京WB_VS_重庆狼队_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-11_北京WB_VS_重庆狼队_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W1D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_138_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-11_北京WB_VS_重庆狼队_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-11_北京WB_VS_重庆狼队_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W1D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_140_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-11_北京WB_VS_重庆狼队_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-11_北京WB_VS_重庆狼队_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W1D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_139_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-11_北京WB_VS_重庆狼队_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-11_北京WB_VS_重庆狼队_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W1D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_142_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-11_北京WB_VS_重庆狼队_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-11_北京WB_VS_重庆狼队_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W1D2_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_141_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-12_成都AG超玩会_VS_深圳DYG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-12_成都AG超玩会_VS_深圳DYG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W2D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_143_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-12_成都AG超玩会_VS_深圳DYG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-12_成都AG超玩会_VS_深圳DYG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W2D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_145_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-12_成都AG超玩会_VS_深圳DYG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-12_成都AG超玩会_VS_深圳DYG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W2D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_144_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_北京WB_VS_北京JDG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_北京WB_VS_北京JDG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_146_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_北京WB_VS_北京JDG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_北京WB_VS_北京JDG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D1_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_148_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_北京WB_VS_北京JDG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_北京WB_VS_北京JDG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D1_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_147_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_北京WB_VS_北京JDG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_北京WB_VS_北京JDG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D1_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_150_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_北京WB_VS_北京JDG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_北京WB_VS_北京JDG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D1_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_149_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_成都AG超玩会_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_成都AG超玩会_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_153_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_成都AG超玩会_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_成都AG超玩会_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_152_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_成都AG超玩会_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_成都AG超玩会_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_154_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_重庆狼队_VS_深圳DYG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_重庆狼队_VS_深圳DYG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_155_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_重庆狼队_VS_深圳DYG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_重庆狼队_VS_深圳DYG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_157_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_重庆狼队_VS_深圳DYG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_重庆狼队_VS_深圳DYG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_156_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_重庆狼队_VS_深圳DYG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_重庆狼队_VS_深圳DYG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_159_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-14_重庆狼队_VS_深圳DYG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-14_重庆狼队_VS_深圳DYG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M8W4D2_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_158_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_成都AG超玩会_VS_北京JDG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_成都AG超玩会_VS_北京JDG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_160_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_成都AG超玩会_VS_北京JDG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_成都AG超玩会_VS_北京JDG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D2_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_162_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_成都AG超玩会_VS_北京JDG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_成都AG超玩会_VS_北京JDG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D2_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_161_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_成都AG超玩会_VS_北京JDG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_成都AG超玩会_VS_北京JDG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D2_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_164_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_成都AG超玩会_VS_北京JDG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_成都AG超玩会_VS_北京JDG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D2_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_163_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_重庆狼队_VS_KSG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_重庆狼队_VS_KSG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_165_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_重庆狼队_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_重庆狼队_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D1_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_167_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_重庆狼队_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_重庆狼队_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D1_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_166_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_重庆狼队_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_重庆狼队_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D1_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_169_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-18_重庆狼队_VS_KSG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-18_重庆狼队_VS_KSG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W1D1_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_168_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-21_重庆狼队_VS_成都AG超玩会_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-21_重庆狼队_VS_成都AG超玩会_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W4D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_170_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-21_重庆狼队_VS_成都AG超玩会_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-21_重庆狼队_VS_成都AG超玩会_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W4D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_172_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-21_重庆狼队_VS_成都AG超玩会_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-21_重庆狼队_VS_成都AG超玩会_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M9W4D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_171_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-28_北京JDG_VS_成都AG超玩会_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-28_北京JDG_VS_成都AG超玩会_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D3_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_118_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-28_北京JDG_VS_成都AG超玩会_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-28_北京JDG_VS_成都AG超玩会_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D3_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_120_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-28_北京JDG_VS_成都AG超玩会_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-28_北京JDG_VS_成都AG超玩会_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D3_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_119_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-28_北京JDG_VS_成都AG超玩会_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-28_北京JDG_VS_成都AG超玩会_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D3_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_121_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_122_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_125_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_124_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_128_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_126_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第6局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第6局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R6_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_127_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-03-29_重庆狼队_VS_KSG_第7局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-03-29_重庆狼队_VS_KSG_第7局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D4_R7_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_123_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-03_成都AG超玩会_VS_重庆狼队_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-03_成都AG超玩会_VS_重庆狼队_第1局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D9_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_129_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-03_成都AG超玩会_VS_重庆狼队_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-03_成都AG超玩会_VS_重庆狼队_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D9_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_131_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-03_成都AG超玩会_VS_重庆狼队_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-03_成都AG超玩会_VS_重庆狼队_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D9_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_130_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-03_成都AG超玩会_VS_重庆狼队_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-03_成都AG超玩会_VS_重庆狼队_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D9_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_132_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-05_成都AG超玩会_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-05_成都AG超玩会_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D11_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_134_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-05_成都AG超玩会_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-05_成都AG超玩会_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D11_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_133_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-05_成都AG超玩会_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-05_成都AG超玩会_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D11_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_137_part1"
+    ],
+    "subset": "validation",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-05_成都AG超玩会_VS_KSG_第5局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-05_成都AG超玩会_VS_KSG_第5局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D11_R5_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_135_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-05_成都AG超玩会_VS_KSG_第6局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-05_成都AG超玩会_VS_KSG_第6局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D11_R6_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_136_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-11_重庆狼队_VS_KSG_第2局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-11_重庆狼队_VS_KSG_第2局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D12_R2_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_116_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-11_重庆狼队_VS_KSG_第3局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-11_重庆狼队_VS_KSG_第3局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D12_R3_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_115_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-04-11_重庆狼队_VS_KSG_第4局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-04-11_重庆狼队_VS_KSG_第4局_全局回放.mp4",
+    "job_id": "KPL2026S1M10W1D12_R4_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_117_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-06-17_佛山DRG_VS_广州TTG_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-17_佛山DRG_VS_广州TTG_第1局_全局回放.mp4",
+    "job_id": "KPL2026S2M1W1D1_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_203_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-06-17_北京WB_VS_武汉eStarPro_第1局_全局回放",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-17_北京WB_VS_武汉eStarPro_第1局_全局回放.mp4",
+    "job_id": "KPL2026S2M1W1D2_R1_OBSERVER",
+    "source_annotation_ids": [
+      "kpl_202_part1"
+    ],
+    "subset": "training",
+    "perspective": "observer"
+  },
+  {
+    "video_id": "2026-06-24_KSG_中单流浪_武则天_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_KSG_中单流浪_武则天_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D3_R2_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_206_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_KSG_中单流浪_沈梦溪_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_KSG_中单流浪_沈梦溪_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D3_R3_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_205_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_KSG_中单流浪_海月_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_KSG_中单流浪_海月_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D3_R1_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_204_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_SYG_中单小果汁_不知火舞_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_SYG_中单小果汁_不知火舞_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D1_R2_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_209_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_SYG_中单小果汁_女娲_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_SYG_中单小果汁_女娲_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D1_R5_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_210_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_SYG_中单小果汁_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_SYG_中单小果汁_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D1_R3_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_208_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_SYG_中单小果汁_小乔_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_SYG_中单小果汁_小乔_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D1_R1_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_207_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_SYG_中单小果汁_武则天_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_SYG_中单小果汁_武则天_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D1_R4_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_211_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_西安WE_中单明崽_嬴政_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_西安WE_中单明崽_嬴政_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D2_R1_MID_70010360",
+    "source_annotation_ids": [
+      "kpl_212_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_西安WE_中单明崽_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_西安WE_中单明崽_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D2_R2_MID_70010360",
+    "source_annotation_ids": [
+      "kpl_214_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_西安WE_中单明崽_沈梦溪_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_西安WE_中单明崽_沈梦溪_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D2_R3_MID_70010360",
+    "source_annotation_ids": [
+      "kpl_213_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-24_西安WE_中单明崽_王昭君_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-24_西安WE_中单明崽_王昭君_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W1D2_R4_MID_70010360",
+    "source_annotation_ids": [
+      "kpl_215_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_北京WB_中单听悦_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_北京WB_中单听悦_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D1_R3_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_219_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_北京WB_中单听悦_王昭君_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_北京WB_中单听悦_王昭君_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D1_R2_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_220_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_杭州LGD.NBW_中单九尾_不知火舞_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_杭州LGD.NBW_中单九尾_不知火舞_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D3_R1_MID_60010463",
+    "source_annotation_ids": [
+      "kpl_221_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_杭州LGD.NBW_中单九尾_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_杭州LGD.NBW_中单九尾_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D3_R3_MID_60010463",
+    "source_annotation_ids": [
+      "kpl_222_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_杭州LGD.NBW_中单九尾_沈梦溪_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_杭州LGD.NBW_中单九尾_沈梦溪_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D3_R2_MID_60010463",
+    "source_annotation_ids": [
+      "kpl_223_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_深圳DYG_中单向鱼_不知火舞_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_深圳DYG_中单向鱼_不知火舞_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D2_R3_MID_60010954",
+    "source_annotation_ids": [
+      "kpl_217_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_深圳DYG_中单向鱼_安琪拉_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_深圳DYG_中单向鱼_安琪拉_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D2_R2_MID_60010954",
+    "source_annotation_ids": [
+      "kpl_218_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-25_深圳DYG_中单向鱼_小乔_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-25_深圳DYG_中单向鱼_小乔_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W2D2_R1_MID_60010954",
+    "source_annotation_ids": [
+      "kpl_216_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_上海EDG.M_中单花卷_不知火舞_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_上海EDG.M_中单花卷_不知火舞_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D2_R3_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_225_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_上海EDG.M_中单花卷_嬴政_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_上海EDG.M_中单花卷_嬴政_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D2_R4_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_228_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_上海EDG.M_中单花卷_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_上海EDG.M_中单花卷_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D2_R2_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_226_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_上海EDG.M_中单花卷_武则天_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_上海EDG.M_中单花卷_武则天_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D2_R1_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_224_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_上海EDG.M_中单花卷_沈梦溪_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_上海EDG.M_中单花卷_沈梦溪_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D2_R5_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_227_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_北京JDG_中单清融_嬴政_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_北京JDG_中单清融_嬴政_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D3_R5_MID_60010953",
+    "source_annotation_ids": [
+      "kpl_232_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_北京JDG_中单清融_安琪拉_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_北京JDG_中单清融_安琪拉_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D3_R1_MID_60010953",
+    "source_annotation_ids": [
+      "kpl_229_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_北京JDG_中单清融_小乔_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_北京JDG_中单清融_小乔_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D3_R3_MID_60010953",
+    "source_annotation_ids": [
+      "kpl_230_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_北京JDG_中单清融_沈梦溪_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_北京JDG_中单清融_沈梦溪_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D3_R4_MID_60010953",
+    "source_annotation_ids": [
+      "kpl_233_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_北京JDG_中单清融_海月_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_北京JDG_中单清融_海月_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D3_R2_MID_60010953",
+    "source_annotation_ids": [
+      "kpl_231_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_长沙TES.A_中单七_不知火舞_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_长沙TES.A_中单七_不知火舞_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D1_R2_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_236_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_长沙TES.A_中单七_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_长沙TES.A_中单七_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D1_R3_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_235_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-26_长沙TES.A_中单七_武则天_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-26_长沙TES.A_中单七_武则天_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W3D1_R1_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_234_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_KSG_中单流浪_嬴政_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_KSG_中单流浪_嬴政_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D2_R2_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_239_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_KSG_中单流浪_安琪拉_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_KSG_中单流浪_安琪拉_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D2_R1_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_237_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_KSG_中单流浪_沈梦溪_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_KSG_中单流浪_沈梦溪_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D2_R4_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_240_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_KSG_中单流浪_王昭君_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_KSG_中单流浪_王昭君_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D2_R3_MID_60011554",
+    "source_annotation_ids": [
+      "kpl_238_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_SYG_中单小果汁_嬴政_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_SYG_中单小果汁_嬴政_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D1_R4_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_245_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_SYG_中单小果汁_小乔_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_SYG_中单小果汁_小乔_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D1_R5_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_244_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_SYG_中单小果汁_武则天_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_SYG_中单小果汁_武则天_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D1_R2_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_243_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_SYG_中单小果汁_海月_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_SYG_中单小果汁_海月_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D1_R3_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_242_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_SYG_中单小果汁_王昭君_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_SYG_中单小果汁_王昭君_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D1_R1_MID_60011774",
+    "source_annotation_ids": [
+      "kpl_241_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_济南RW侠_中单挽墨_安琪拉_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_济南RW侠_中单挽墨_安琪拉_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D3_R1_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_246_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_济南RW侠_中单挽墨_武则天_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_济南RW侠_中单挽墨_武则天_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D3_R3_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_247_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-27_济南RW侠_中单挽墨_海月_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-27_济南RW侠_中单挽墨_海月_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W4D3_R2_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_248_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_北京WB_中单听悦_女娲_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_北京WB_中单听悦_女娲_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D2_R3_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_250_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_北京WB_中单听悦_嬴政_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_北京WB_中单听悦_嬴政_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D2_R2_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_251_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_北京WB_中单听悦_武则天_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_北京WB_中单听悦_武则天_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D2_R4_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_252_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_北京WB_中单听悦_海月_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_北京WB_中单听悦_海月_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D2_R1_MID_60011929",
+    "source_annotation_ids": [
+      "kpl_249_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_杭州LGD.NBW_中单九尾_姜子牙_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_杭州LGD.NBW_中单九尾_姜子牙_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D1_R3_MID_60010463",
+    "source_annotation_ids": [
+      "kpl_253_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_重庆狼队_中单紫幻_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_重庆狼队_中单紫幻_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D3_R2_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_257_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_重庆狼队_中单紫幻_武则天_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_重庆狼队_中单紫幻_武则天_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D3_R1_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_255_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-06-28_重庆狼队_中单紫幻_海月_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-06-28_重庆狼队_中单紫幻_海月_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M2W5D3_R3_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_256_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-27_上海EDG.M_中单花卷_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-27_上海EDG.M_中单花卷_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D1_R3_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_002_part1",
+      "kpl_012_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-27_上海EDG.M_中单花卷_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-27_上海EDG.M_中单花卷_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D1_R2_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_003_part1",
+      "kpl_013_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-27_上海EDG.M_中单花卷_武则天_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-27_上海EDG.M_中单花卷_武则天_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D1_R4_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_005_part1",
+      "kpl_015_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-27_上海EDG.M_中单花卷_沈梦溪_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-27_上海EDG.M_中单花卷_沈梦溪_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D1_R5_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_004_part1",
+      "kpl_014_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-27_上海EDG.M_中单花卷_海月_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-27_上海EDG.M_中单花卷_海月_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D1_R1_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_001_part1",
+      "kpl_011_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-28_济南RW侠_中单挽墨_不知火舞_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-28_济南RW侠_中单挽墨_不知火舞_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D2_R1_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_006_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-28_济南RW侠_中单挽墨_嬴政_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-28_济南RW侠_中单挽墨_嬴政_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D2_R4_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_010_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-28_济南RW侠_中单挽墨_武则天_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-28_济南RW侠_中单挽墨_武则天_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D2_R5_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_009_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-28_济南RW侠_中单挽墨_沈梦溪_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-28_济南RW侠_中单挽墨_沈梦溪_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D2_R2_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_008_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-28_济南RW侠_中单挽墨_海月_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-28_济南RW侠_中单挽墨_海月_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D2_R3_MID_60011787",
+    "source_annotation_ids": [
+      "kpl_007_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_不知火舞_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_不知火舞_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R2_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_019_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_姜子牙_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_姜子牙_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R3_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_018_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_安琪拉_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_安琪拉_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R5_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_020_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_小乔_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_小乔_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R1_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_016_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_小乔_第7局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_小乔_第7局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R7_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_017_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_武则天_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_武则天_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R6_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_021_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-29_重庆狼队_中单紫幻_沈梦溪_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-29_重庆狼队_中单紫幻_沈梦溪_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D3_R4_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_022_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_女娲_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_女娲_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R5_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_026_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_嫦娥_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_嫦娥_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R6_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_027_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_嬴政_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_嬴政_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R1_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_023_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_安琪拉_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_安琪拉_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R4_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_028_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_沈梦溪_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_沈梦溪_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R2_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_025_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-30_北京JDG_中单昊昊_海月_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-30_北京JDG_中单昊昊_海月_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D4_R3_MID_60012230",
+    "source_annotation_ids": [
+      "kpl_024_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_姜子牙_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_姜子牙_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R4_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_035_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_嬴政_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_嬴政_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R5_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_033_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_安琪拉_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_安琪拉_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R2_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_032_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_武则天_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_武则天_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R6_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_034_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_沈梦溪_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_沈梦溪_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R1_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_029_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_沈梦溪_第7局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_沈梦溪_第7局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R7_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_030_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-08-31_上海EDG.M_中单花卷_海月_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-08-31_上海EDG.M_中单花卷_海月_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D5_R3_MID_60010941",
+    "source_annotation_ids": [
+      "kpl_031_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-01_成都AG超玩会_中单长生_小乔_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-01_成都AG超玩会_中单长生_小乔_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D6_R1_MID_70010326",
+    "source_annotation_ids": [
+      "kpl_037_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-01_成都AG超玩会_中单长生_武则天_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-01_成都AG超玩会_中单长生_武则天_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D6_R4_MID_70010326",
+    "source_annotation_ids": [
+      "kpl_040_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-01_成都AG超玩会_中单长生_沈梦溪_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-01_成都AG超玩会_中单长生_沈梦溪_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D6_R5_MID_70010326",
+    "source_annotation_ids": [
+      "kpl_039_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-01_成都AG超玩会_中单长生_海月_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-01_成都AG超玩会_中单长生_海月_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D6_R2_MID_70010326",
+    "source_annotation_ids": [
+      "kpl_036_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-01_成都AG超玩会_中单长生_王昭君_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-01_成都AG超玩会_中单长生_王昭君_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D6_R3_MID_70010326",
+    "source_annotation_ids": [
+      "kpl_038_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_女娲_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_女娲_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R6_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_045_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_嫦娥_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_嫦娥_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R4_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_046_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_嬴政_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_嬴政_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R3_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_042_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_安琪拉_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_安琪拉_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R2_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_043_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_武则天_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_武则天_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R5_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_044_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-02_长沙TES.A_中单七_海月_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-02_长沙TES.A_中单七_海月_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D7_R1_MID_60012288",
+    "source_annotation_ids": [
+      "kpl_041_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_女娲_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_女娲_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R5_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_051_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_姜子牙_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_姜子牙_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R3_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_049_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_嫦娥_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_嫦娥_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R6_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_052_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R2_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_050_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_小乔_第7局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_小乔_第7局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R7_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_048_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_沈梦溪_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_沈梦溪_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R1_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_047_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-03_广州TTG_中单鹤辞_海月_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-03_广州TTG_中单鹤辞_海月_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D8_R4_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_053_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-04_重庆狼队_中单紫幻_安琪拉_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-04_重庆狼队_中单紫幻_安琪拉_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D9_R3_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_055_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-04_重庆狼队_中单紫幻_小乔_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-04_重庆狼队_中单紫幻_小乔_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D9_R2_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_056_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-04_重庆狼队_中单紫幻_海月_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-04_重庆狼队_中单紫幻_海月_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D9_R1_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_054_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-04_重庆狼队_中单紫幻_西施_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-04_重庆狼队_中单紫幻_西施_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D9_R4_MID_60011430",
+    "source_annotation_ids": [
+      "kpl_057_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-05_广州TTG_中单鹤辞_不知火舞_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-05_广州TTG_中单鹤辞_不知火舞_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D10_R4_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_062_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-05_广州TTG_中单鹤辞_安琪拉_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-05_广州TTG_中单鹤辞_安琪拉_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D10_R2_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_060_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-05_广州TTG_中单鹤辞_武则天_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-05_广州TTG_中单鹤辞_武则天_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D10_R1_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_058_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-05_广州TTG_中单鹤辞_沈梦溪_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-05_广州TTG_中单鹤辞_沈梦溪_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D10_R3_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_059_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-05_广州TTG_中单鹤辞_海诺_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-05_广州TTG_中单鹤辞_海诺_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D10_R5_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_061_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_姜子牙_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_姜子牙_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R1_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_108_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_嫦娥_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_嫦娥_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R3_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_110_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_安琪拉_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_安琪拉_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R6_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_113_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_小乔_第7局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_小乔_第7局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R7_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_109_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_杨玉环_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_杨玉环_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R4_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_114_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_沈梦溪_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_沈梦溪_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R2_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_111_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-06_广州TTG_中单鹤辞_海诺_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-06_广州TTG_中单鹤辞_海诺_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M10W1D11_R5_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_112_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_不知火舞_第3局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_不知火舞_第3局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R3_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_197_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_女娲_第1局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_女娲_第1局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R1_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_195_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_嬴政_第4局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_嬴政_第4局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R4_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_201_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_小乔_第7局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_小乔_第7局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R7_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_196_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_沈梦溪_第2局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_沈梦溪_第2局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R2_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_198_part1"
+    ],
+    "subset": "validation",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_海月_第5局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_海月_第5局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R5_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_199_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  },
+  {
+    "video_id": "2026-09-12_广州TTG_中单鹤辞_海诺_第6局_第一视角",
+    "video_path": "E:\\ai教练\\训练数据\\KPL视频下载\\videos\\2026-09-12_广州TTG_中单鹤辞_海诺_第6局_第一视角.mp4",
+    "job_id": "KPL2026S2M18W1D1_R6_MID_60011742",
+    "source_annotation_ids": [
+      "kpl_200_part1"
+    ],
+    "subset": "training",
+    "perspective": "mid_first_person"
+  }
+]
